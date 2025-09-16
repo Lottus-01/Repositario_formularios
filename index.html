@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+
+    <div style="text-align: center"> 
+    <img src="img/caramelo.jpg" alt="caramelo" class="caramelo">
+</div>
+
+    <div class="container">
+        <form action="" method="get">
+            <label for="name">Name:</label> <br>
+            <input type="text"placeholder="name here-" disabled0> <br> <br>
+            <label for="">Card number</label>
+            <input type="text" placeholder="Digit the card number-" required>
+            
+            <label for="password">Password</label>
+            <input type="number" pass="password" id="password" max="999"> <br><br>
+            
+        
+            <label for="language"></label> <br>
+            <input type="checkbox" value="bradesco" name="php" id="bradesco"><label for="php">Bradesco</label> <br>
+            <input type="checkbox" value="nubank" name="nubank" id="nubank"><label for="php">Nubank</label><br>
+            <input type="checkbox" value="ital" name="ital" id="itau"><label for="php">Itau</label> <br><br>
+
+            <label for="sex">Sex</label> <br>
+            <input type="radio" name="sex" id="sex" value="Man"> <label for="masc">Man</label>
+            <input type="radio" name="sex" id="sex" value="women"> <label for="fem">Women</label> <br><br>
+           
+            <label for="describtion"></label>describ your house:<br>
+            <textarea name="" id="" cols="50" rows="5"></textarea><br>
+           
+            <label for="stad">Select where you live</label><br>
+            <select name="stad" id="stad">
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PI">Piauí</option>
+            </select><br><br>
+
+            <label for="agree">Read and agree with the terms</label>
+            <input type="checkbox" name="agree" id="submit">
+
+            <input type="submit" value="Send">
+            
+        </form>
+    </div>
+</body>
+</html>
